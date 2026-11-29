@@ -25,6 +25,8 @@ const testimonials = [
     quote: "Megan did a great job digitizing several videos for me. She was communicative and was done so fast! I’d recommend her without reservation." },
   { name: "Tisa S.", rating: 5,
     quote: "She has worked several times helping me convert all of mine and has done an excellent job! You may want to consider having this done before yours go bad!" },
+  { name: "Kent N.", rating: 5,
+    quote: "Old CDs and VHS were copied accurately with extremely high-quality. Thumb drive contained everything we wanted and the price was very reasonable. I highly recommend this service." },
 ];
 
 /* ── Preview cards ────────────────────────────────────────────── */
