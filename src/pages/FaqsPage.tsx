@@ -6,7 +6,7 @@ import { FadeIn, PageHero } from "../components/ui";
 
 const faqs = [
   { q: "How long does the conversion process take?",
-    a: "Most orders are completed within 1–2 weeks. My average turnaround is just 3 days for shorter orders from the time I pick up your materials. Rush orders are available for a $25 add-on — just mention it when you submit your order." },
+    a: "Most orders are completed within 1–2 weeks. My average turnaround is just 3 days for shorter orders from the time I pick up your materials." },
   { q: "What tape and disc formats do you accept?",
     a: "I accept VHS, VHS-C, 8mm Camcorder, Hi8, Digital8, and DVDs. If you have a format you're unsure about, just reach out — I'm happy to check before you commit. However, I do require the originial recording devices for 8mm Camcorder, Hi8, Digital8, and MiniDV." },
   { q: "How does pickup and dropoff work?",
