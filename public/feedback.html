@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Share your feedback · Past Forward Indy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Swap these to match the live site */
+  --bg:#14291f; --card:#1c3629; --ink:#f4ecd8; --muted:#a9b3a2; --line:#34523f;
+  --accent:#e0c987; --accent-ink:#14291f; --star:#e8c766; --soft:#26443316;
+  --serif:'Lora',Georgia,'Times New Roman',serif; --sans:'Lora',Georgia,serif; color-scheme:dark;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+:root{--soft:#27453500;--soft:#294a38}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#1d3a2c 0%,var(--bg) 60%) fixed;color:var(--ink);font:16px/1.5 var(--sans)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:7px;z-index:5;background:linear-gradient(90deg,#d8333a 0 20%,#e2692b 20% 40%,#efb92f 40% 60%,#3f9a55 60% 80%,#3b82d6 80%)}
+.pill{display:inline-block;background:var(--soft);color:var(--accent);font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border-radius:999px}
+h1 em{color:var(--accent);font-style:normal}
+.wrap{max-width:620px;margin:0 auto;padding:28px 18px 56px}
+.brand{text-align:center;margin-bottom:22px}
+.brand .logo{font:700 28px var(--serif);color:var(--accent);margin-bottom:20px}
+.brand .logo small{display:block;font:700 11px var(--serif);letter-spacing:.3em;text-transform:uppercase;margin-top:2px}
+h1{font:700 40px/1.12 var(--serif);margin:16px 0 10px}
+.brand p{color:var(--muted);margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.field{margin-bottom:24px}
+label,.lbl{display:block;font-weight:600;margin-bottom:8px}
+.hint{font-weight:400;color:var(--muted);font-size:14px}
+input[type=text],textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:13px 14px}
+input:focus,textarea:focus{outline:3px solid color-mix(in srgb,var(--accent) 30%,transparent);border-color:var(--accent)}
+textarea{min-height:130px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stars{display:flex;gap:6px;justify-content:center}
+.stars button{background:none;border:0;font-size:46px;line-height:1;color:var(--line);cursor:pointer;padding:2px 4px;transition:transform .12s}
+.stars button.on{color:var(--star)}
+.stars button:hover{transform:scale(1.12)}
+.stars button:focus-visible{outline:3px solid var(--accent);border-radius:10px}
+.starlabel{text-align:center;color:var(--muted);height:22px;margin-top:4px;font-family:var(--serif);font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.count{text-align:right;font-size:13px;color:var(--muted);margin-top:4px}
+.consent{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-radius:12px;padding:14px;cursor:pointer}
+.consent input{width:22px;height:22px;margin-top:2px;accent-color:var(--accent);flex:none}
+.consent span{font-size:15px}
+.submit{width:100%;margin-top:18px;font:700 17px var(--sans);background:var(--accent);color:var(--accent-ink);border:0;border-radius:14px;padding:16px;cursor:pointer}
+.submit:disabled{opacity:.45;cursor:not-allowed}
+.need{text-align:center;color:var(--muted);font-size:13px;margin-top:8px;min-height:18px}
+.preview{margin-top:26px}
+.preview h2{font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;margin:0 0 10px}
+.tcard{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:18px}
+.tcard .s{color:var(--star);letter-spacing:2px;font-size:18px}
+.tcard q{display:block;quotes:none;font:italic 17px/1.5 var(--serif);margin:8px 0 10px}
+.tcard .n{font-weight:700;font-size:14px}
+.ph{color:var(--muted)}
+.thanks{text-align:center;padding:18px 4px}
+.thanks .big{font-size:54px}
+.thanks h2{font:700 26px var(--serif);margin:8px 0}
+.thanks p{color:var(--muted)}
+.hidden{display:none}
+.private{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px}
+.private textarea{min-height:90px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <div class="logo">Past Forward<small>Indianapolis</small></div>
+    <span class="pill">● Share your feedback</span>
+    <h1>How did I <em>do</em>?</h1>
+    <p>Your memories are home safe. Got a minute to tell me about it?</p>
+  </div>
+
+  <div class="card" id="formCard">
+    <input type="text" id="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+    <div class="field">
+      <div class="lbl">Your name</div>
+      <div class="row">
+        <input type="text" id="first" placeholder="First name" autocomplete="given-name" aria-label="First name">
+        <input type="text" id="last" placeholder="Last name" autocomplete="family-name" aria-label="Last name">
+      </div>
+      <div class="hint" style="margin-top:6px">Only your first name and last initial will ever be shown.</div>
+    </div>
+
+    <div class="field">
+      <div class="lbl" style="text-align:center">How would you rate your experience?</div>
+      <div class="stars" id="stars" role="radiogroup" aria-label="Star rating"></div>
+      <div class="starlabel" id="starlabel"></div>
+    </div>
+
+    <div class="field">
+      <label for="comment">Tell me about it <span class="hint">(a sentence or two is perfect)</span></label>
+      <textarea id="comment" maxlength="600" placeholder="What did you have digitized? How was working with me?"></textarea>
+      <div class="count"><span id="cc">0</span>/600</div>
+    </div>
+
+    <div class="field">
+      <div class="lbl">How did you find me? <span class="hint">(tap one)</span></div>
+      <div class="chips" id="chips"></div>
+      <input type="text" id="srcDetail" class="hidden" style="margin-top:10px" placeholder="Tell me more (who referred you, which group, etc.)" aria-label="More detail">
+    </div>
+
+    <div class="field private">
+      <label for="privateFb">🔒 Anything I could do better? <span class="hint">(optional)</span></label>
+      <textarea id="privateFb" maxlength="1000" placeholder="Pricing, turnaround, communication, pickup… honest thoughts help me improve."></textarea>
+      <div class="hint" style="margin-top:6px">This part is private. Only I see it, and it is never posted on the website.</div>
+    </div>
+
+    <label class="consent">
+      <input type="checkbox" id="ok">
+      <span>I’m okay with my review being shown on pastforwardindy.com with my first name and last initial.</span>
+    </label>
+
+    <button class="submit" id="go" disabled>Send my feedback</button>
+    <div class="need" id="need"></div>
+  </div>
+
+  <div class="card hidden thanks" id="thanks">
+    <div class="big">💛</div>
+    <h2>Thank you, <span id="tyName"></span>!</h2>
+    <p>Your feedback means the world to me and my small business. If you ever find another box of old tapes, you know where to find me.</p>
+  </div>
+
+  <div class="preview" id="preview">
+    <h2>Preview: how it may look on my site</h2>
+    <div class="tcard">
+      <div class="s" id="pStars">☆☆☆☆☆</div>
+      <q id="pQuote" class="ph">Your words will appear here…</q>
+      <div class="n" id="pName">First L.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz2rGExNWbXtdCxOJy9wGK9JgwUQeiBEBy_oYPRhLDlIzoewk9Cshi1Ms9o4DlUvVg-5g/exec";
+var SOURCES = ["Friend or family","Flyer","Instagram","Facebook","Google search","Nextdoor","Other"];
+var LABELS = ["","Not great","Could be better","Pretty good","Really good","Loved it!"];
+var state = {rating:0, source:""};
+var $ = function(id){ return document.getElementById(id); };
+
+var starsEl = $("stars");
+for (var i = 1; i <= 5; i++) {
+  (function(n){
+    var b = document.createElement("button");
+    b.type = "button"; b.textContent = "★";
+    b.setAttribute("role","radio"); b.setAttribute("aria-label", n + " star" + (n > 1 ? "s" : ""));
+    b.addEventListener("click", function(){ state.rating = n; update(); });
+    starsEl.appendChild(b);
+  })(i);
+}
+
+var chipsEl = $("chips");
+SOURCES.forEach(function(s){
+  var b = document.createElement("button");
+  b.type = "button"; b.textContent = s; b.setAttribute("aria-pressed","false");
+  b.addEventListener("click", function(){
+    state.source = s;
+    var all = chipsEl.children;
+    for (var k = 0; k < all.length; k++) {
+      all[k].setAttribute("aria-pressed", all[k] === b ? "true" : "false");
+    }
+    $("srcDetail").classList.remove("hidden");
+    update();
+  });
+  chipsEl.appendChild(b);
+});
+
+function displayName(){
+  var f = $("first").value.trim();
+  var l = $("last").value.trim();
+  if (!f) return "First L.";
+  var initial = "";
+  if (l) initial = " " + l.charAt(0).toUpperCase() + ".";
+  return f.charAt(0).toUpperCase() + f.slice(1) + initial;
+}
+
+function update(){
+  var btns = starsEl.children;
+  for (var i = 0; i < btns.length; i++) {
+    if (i < state.rating) btns[i].classList.add("on"); else btns[i].classList.remove("on");
+    btns[i].setAttribute("aria-checked", (i + 1 === state.rating) ? "true" : "false");
+  }
+  $("starlabel").textContent = LABELS[state.rating];
+  var c = $("comment").value.trim();
+  $("cc").textContent = $("comment").value.length;
+
+  var s = "";
+  for (var j = 0; j < 5; j++) { if (j < state.rating) s += "★"; else s += "☆"; }
+  $("pStars").textContent = s;
+  var q = $("pQuote");
+  if (c) { q.textContent = "“" + c + "”"; q.classList.remove("ph"); }
+  else { q.textContent = "Your words will appear here…"; q.classList.add("ph"); }
+  $("pName").textContent = displayName();
+
+  var missing = [];
+  if (!$("first").value.trim()) missing.push("your first name");
+  if (!state.rating) missing.push("a star rating");
+  if (!c) missing.push("a comment");
+  if (!state.source) missing.push("how you found me");
+  if (!$("ok").checked) missing.push("the permission box");
+  $("go").disabled = missing.length > 0;
+  if (missing.length) $("need").textContent = "Still needed: " + missing.join(", ");
+  else $("need").textContent = "";
+}
+
+["first","last","comment","srcDetail"].forEach(function(id){ $(id).addEventListener("input", update); });
+$("ok").addEventListener("change", update);
+
+$("go").addEventListener("click", function(){
+  if ($("website").value) { return; }
+  var payload = {
+    name: displayName(),
+    rating: state.rating,
+    quote: $("comment").value.trim(),
+    source: state.source,
+    sourceDetail: $("srcDetail").value.trim(),
+    privateFeedback: $("privateFb").value.trim(),
+    consent: $("ok").checked
+  };
+  var btn = $("go");
+  btn.disabled = true;
+  btn.textContent = "Sending\u2026";
+  fetch(SCRIPT_URL, {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify(payload)
+  }).then(function(){
+    $("tyName").textContent = $("first").value.trim();
+    $("formCard").classList.add("hidden");
+    $("preview").classList.add("hidden");
+    $("thanks").classList.remove("hidden");
+    window.scrollTo(0, 0);
+  }).catch(function(){
+    btn.disabled = false;
+    btn.textContent = "Send my feedback";
+    $("need").textContent = "Something went wrong. Please try again.";
+  });
+});
+update();
+</script>
+</body>
+</html>
