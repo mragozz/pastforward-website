@@ -346,7 +346,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-white">
             {[
-              { target: 260, suffix: "+", label: "Tapes Converted" },
+              { target: 310, suffix: "+", label: "Tapes Converted" },
               { target: 3, suffix: " Days", label: "Average Turnaround for 1-2 Tapes" },
               { target: 2, prefix: "≤", suffix: " Weeks", label: "Larger Orders Done" },
               { target: 100, suffix: "%", label: "Originals Returned" },
