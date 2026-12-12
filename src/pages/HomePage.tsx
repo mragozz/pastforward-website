@@ -27,6 +27,8 @@ const testimonials = [
     quote: "She has worked several times helping me convert all of mine and has done an excellent job! You may want to consider having this done before yours go bad!" },
   { name: "Kent N.", rating: 5,
     quote: "Old CDs and VHS were copied accurately with extremely high-quality. Thumb drive contained everything we wanted and the price was very reasonable. I highly recommend this service." },
+  { name: "Nancy O.", rating: 5,
+    quote: "Digitized about 20 VHS tapes from the 1990s. Megan did a great job. Quick turnaround and well organized on a jump drive" },
 ];
 
 /* ── Preview cards ────────────────────────────────────────────── */
