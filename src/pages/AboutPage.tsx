@@ -36,7 +36,7 @@ export default function AboutPage() {
                 className="font-display font-bold text-foreground leading-[1.08]"
                 style={{ fontSize: "clamp(2.8rem, 6vw, 4.6rem)" }}
               >
-                Hi — I'm the person
+                Hi I'm the person
               </motion.h1>
             </div>
             <div className="overflow-hidden mb-8">
@@ -107,14 +107,14 @@ export default function AboutPage() {
                   <p>
                     A few years ago, my family discovered a box of old VHS tapes
                     we hadn't touched in decades. Birthdays, Christmas mornings,
-                    backyard barbecues — moments with relatives who are no longer
+                    backyard barbecues moments with relatives who are no longer
                     with us. Sadly, we were unable to watch any of them because no one had
                     a working VHS player anymore.
                   </p>
                 </FadeIn>
                 <FadeIn delay={0.2}>
                   <p>
-                    I spent weeks figuring out how to get them digitized — the
+                    I spent weeks figuring out how to get them digitized the
                     equipment, the cables, the software. When my family got together again, 
                     we were all able to watch the videos together. I loved being able to share in that joy
                     and reliving their childhood with them.
@@ -131,7 +131,7 @@ export default function AboutPage() {
                 </FadeIn>
                 <FadeIn delay={0.4}>
                   <p className="font-semibold text-foreground text-xl">
-                    Every tape holds someone's laugh, someone's first steps, someone's voice they haven't heard in years — and getting to bring that back is the best part of my day.
+                    Every tape holds someone's laugh, someone's first steps, someone's voice they haven't heard in years and getting to bring that back is the best part of my day.
                   </p>
                 </FadeIn>
               </div>
@@ -150,9 +150,9 @@ export default function AboutPage() {
             {/* Values */}
             <div className="space-y-5 pt-2">
               {[
-                { title: "Personally Handled — Always", body: "I pick up, I digitize, I return. No third parties, no shipping risk, no strangers handling your family heirlooms." },
+                { title: "Personally Handled Always", body: "I pick up, I digitize, I return. No third parties, no shipping risk, no strangers handling your family heirlooms." },
                 { title: "Private & Secure", body: "Your footage is never shared or stored after the project is complete. Your memories stay yours." },
-                { title: "Treated Like My Own", body: "I handle every tape as if it held my own family's memories — because I know exactly what they're worth." },
+                { title: "Treated Like My Own", body: "I handle every tape as if it held my own family's memories because I know exactly what they're worth." },
                 { title: "Fast & Reliable", body: "Most orders are done in 3 days. I communicate clearly and return everything on time, every time." },
               ].map((v, i) => (
                 <FadeIn key={i} delay={i * 0.1}>
