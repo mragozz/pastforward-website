@@ -6,13 +6,13 @@ import { FadeIn, PageHero } from "../components/ui";
 
 const steps = [
   { n: "01", title: "Place an order",
-    body: "Fill out the order form or send a message. Tell me your tape types and quantities — I'll get back to you quickly to schedule a pickup time that works for you.", color: "#C9A34E", text: "#123222" },
+    body: "Fill out the order form or send a message. Tell me your tape types and quantities I'll get back to you quickly to schedule a pickup time that works for you.", color: "#C9A34E", text: "#123222" },
   { n: "02", title: "I Pick Up Your Tapes",
-    body: "I come to you — anywhere in the Indianapolis, Carmel, Westfield, Zionsville and Noblesville areas. I carefully collect every original tape and disc, protected for transport.", color: "#2F6B4F", text: "#F4EBD3" },
+    body: "I come to you anywhere in the Indianapolis, Carmel, Westfield, Zionsville and Noblesville areas. I carefully collect every original tape and disc, protected for transport.", color: "#2F6B4F", text: "#F4EBD3" },
   { n: "03", title: "I Digitize Everything",
     body: "Using professional capture equipment, I convert each tape to a high-quality MP4 file. Every conversion gets a quality check.", color: "#C9A34E", text: "#123222" },
   { n: "04", title: "Your Files Are Ready",
-    body: "You'll receive a USB flash drive or DVD containing all of your files — organized, labeled, and ready to watch on any device.", color: "#2F6B4F", text: "#F4EBD3" },
+    body: "You'll receive a USB flash drive or DVD containing all of your files organized, labeled, and ready to watch on any device.", color: "#2F6B4F", text: "#F4EBD3" },
   { n: "05", title: "I Return Your Originals",
     body: "I personally return every original tape and disc. Nothing is kept, discarded, or damaged. You'll have both your originals and your new digital copies.", color: "#C9A34E", text: "#123222" },
 ];
@@ -41,7 +41,7 @@ export default function ProcessPage() {
       <PageHero
         tag="How It Works"
         title={<>From dusty tape to<br /><em className="not-italic text-accent">digital memory.</em></>}
-        subtitle="A simple, personal, five-step process — handled entirely by me, start to finish. No shipping risk. No strangers. Just careful, local service."
+        subtitle="A simple, personal, five-step process handled entirely by me, start to finish. No shipping risk. No strangers. Just careful, local service."
       >
         <FadeIn delay={0.35}>
           <div className="mt-9 flex max-w-2xl flex-wrap gap-3 text-sm font-bold text-foreground/70">
@@ -120,8 +120,8 @@ export default function ProcessPage() {
           <div className="grid md:grid-cols-3 gap-7">
             {[
               { title: "100% Personal", body: "No drop boxes, no shipping, no strangers. I personally handle every tape from pickup to return." },
-              { title: "Truly Local", body: "I serve the Indianapolis, Carmel, Westfield, Zionsville and Noblesville areas — which means faster turnaround, personal accountability, and a face behind the service." },
-              { title: "Free Pickup & Return", body: "I come to you — your home, your office, wherever works. No mailing necessary." },
+              { title: "Truly Local", body: "I serve the Indianapolis, Carmel, Westfield, Zionsville and Noblesville areas which means faster turnaround, personal accountability, and a face behind the service." },
+              { title: "Free Pickup & Return", body: "I come to you your home, your office, wherever works. No mailing necessary." },
             ].map((v, i) => (
               <FadeIn key={i} delay={i * 0.13}>
                 <div className="bg-card rounded-2xl p-8 border border-border text-center">
@@ -148,7 +148,7 @@ export default function ProcessPage() {
                   If it plays video,<br />I can digitize it.
                 </h2>
                 <p className="text-xl text-foreground/60 leading-relaxed mb-8">
-                  VHS, Hi8, MiniDV, DVD — every major home video format from
+                  VHS, Hi8, MiniDV, DVD every major home video format from
                   the last 50 years. If you're unsure what you have, just bring
                   it and I'll identify it for free.
                 </p>
