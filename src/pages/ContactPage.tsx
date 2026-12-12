@@ -398,7 +398,7 @@ export default function ContactPage() {
                   <div>
                     <div className="font-hand text-2xl font-bold text-[#2B1B0E] mb-1 leading-tight">Need some editing done?</div>
                     <div className="text-[#2B1B0E]/75 text-base">
-                      Combining multiple tapes into one video, or splitting one into separate clips — $20/hr. Just mention what you'd like in your notes above.
+                      Combining multiple tapes into one video, or splitting one into separate clips $20/hr. Just mention what you'd like in your notes above.
                     </div>
                   </div>
                 </div>
