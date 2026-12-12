@@ -43,7 +43,7 @@ const previews = [
     to: "/services",
     tag: "Services & Pricing",
     title: "Simple, honest\npricing.",
-    body: "VHS from $18, DVDs from $13. No hidden fees, no fine print — just straightforward rates for every format.",
+    body: "VHS from $18, DVDs from $13. No hidden fees, no fine print just straightforward rates for every format.",
     visual: (
       <div className="flex items-end gap-1">
         <span className="font-display text-4xl font-bold text-foreground">$18</span>
@@ -73,7 +73,7 @@ const previews = [
     to: "/faqs",
     tag: "FAQs",
     title: "Got questions?\nWe have answers.",
-    body: "Turnaround times, accepted formats, pickup details, payment — everything you need to know before getting started.",
+    body: "Turnaround times, accepted formats, pickup details, payment everything you need to know before getting started.",
     visual: (
       <div className="space-y-2 text-left">
         {["How long does it take?", "What formats work?"].map((q) => (
@@ -187,7 +187,7 @@ export default function HomePage() {
               transition={{ duration: 0.7, delay: 0.6 }}
               className="text-xl md:text-2xl text-foreground/62 leading-relaxed mb-10 max-w-lg"
             >
-              VHS, Hi8, MiniDV, DVDs — converted into crisp digital files
+              VHS, Hi8, MiniDV, DVDs converted into crisp digital files
               your family can watch, share, and keep forever.
             </motion.p>
 
@@ -261,7 +261,7 @@ export default function HomePage() {
           <FadeIn>
             <div className="mb-8 text-center">
               <span className="inline-block rounded-full bg-accent/10 px-5 py-2.5 text-sm font-bold tracking-widest text-accent uppercase">The memory transfer</span>
-              <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-foreground/60">Watch the journey your memories take—from a treasured tape to a digital file your whole family can enjoy.</p>
+              <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-foreground/60">Watch the journey your memories take from a treasured tape to a digital file your whole family can enjoy.</p>
             </div>
           </FadeIn>
           <MemoryTransferJourney />
@@ -290,7 +290,7 @@ export default function HomePage() {
                 Your Memories Are Running Out of Time
               </h2>
               <p className="text-xl text-foreground/55 max-w-2xl mx-auto leading-relaxed">
-                Magnetic tape degrades every decade — color fades, audio warps,
+                Magnetic tape degrades every decade color fades, audio warps,
                 and tape grows brittle. The longer you wait, the more you risk.
               </p>
             </div>
@@ -303,7 +303,7 @@ export default function HomePage() {
               { Icon: Heart, color: "text-primary", bg: "bg-primary/8", title: "These Are Family Treasures",
                 body: "Birthdays, holidays, first steps, voices of loved ones who are no longer here. They deserve more than a dusty shelf." },
               { Icon: Shield, color: "text-accent", bg: "bg-accent/8", title: "Digital Lasts Forever",
-                body: "A properly saved file can be backed up, shared anywhere in the world, and played on any device — for generations." },
+                body: "A properly saved file can be backed up, shared anywhere in the world, and played on any device for generations." },
             ].map((item, i) => (
               <FadeIn key={i} delay={i * 0.13}>
                 <TiltCard className="bg-card rounded-2xl p-8 border border-border h-full">
