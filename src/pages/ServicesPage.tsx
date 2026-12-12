@@ -29,7 +29,7 @@ export default function ServicesPage() {
       <PageHero
         tag="Services & Pricing"
         title={<>Simple, honest<br /><em className="not-italic text-accent">pricing.</em></>}
-        subtitle="No hidden fees. No fine print. Every format, clearly priced — because you deserve to know exactly what you're paying before you commit."
+        subtitle="No hidden fees. No fine print. Every format, clearly priced because you deserve to know exactly what you're paying before you commit."
       />
 
       {/* Pricing cards */}
@@ -96,7 +96,7 @@ export default function ServicesPage() {
                   ))}
                 </div>
                 <p className="text-white/40 text-sm mb-2">
-                  *Some formats may require the original recording device — reach out and we can discuss it.
+                  *Some formats may require the original recording device reach out and we can discuss it.
                 </p>
               </div>
               <div className="border-t border-white/8 py-4">
@@ -117,7 +117,7 @@ export default function ServicesPage() {
           </FadeIn>
           <div className="grid md:grid-cols-3 gap-7">
             {[
-              { title: "USB Flash Drive", body: "Your files on a physical USB drive — ready to plug into any TV, laptop, or computer. Great for sharing with family. A flash drive sized to fit your files is provided at an additional cost, based on your total file size." },
+              { title: "USB Flash Drive", body: "Your files on a physical USB drive ready to plug into any TV, laptop, or computer. Great for sharing with family. A flash drive sized to fit your files is provided at an additional cost, based on your total file size." },
               { title: "DVD", body: "Replace old or corrupted DVDs, or choose to preserve your VHS memories on new ones." },
             ].map((opt, i) => (
               <FadeIn key={i} delay={i * 0.13}>
