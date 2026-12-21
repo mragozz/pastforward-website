@@ -31,16 +31,17 @@ const initialForm: Form = {
 
 const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwWAafHUL8xiSdebl3WIceF3DBUCfpoxSvfXNTTBAgOGcYSLN-Zj8MpNX4wWFync1Iy/exec";
 
-const FORMATS = ["VHS", "VHS-C", "Camcorder", "8mm", "Hi8", "Digital8", "MiniDV", "DVD"];
+const FORMATS = ["VHS", "VHS-C", "8mm", "Hi8", "Digital8", "MiniDV", "DVD"];
 
 // Formats where the customer must supply the original playback device
-const DEVICE_REQUIRED = ["Hi8", "VHS-C"];
+const DEVICE_REQUIRED = ["Hi8", "Digital8", "VHS-C"];
 const DEVICE_LABELS: Record<string, string> = {
   "Hi8": "the original Hi8 camcorder",
-  "VHS-C": "a VHS-C adapter (the cassette adapter that lets a VCR play VHS-C tapes)",
+  "Digital8": "the original Digital8 camcorder",
+  "VHS-C": "the original camcorder or a VHS-C adapter (the cassette adapter that lets a VCR play VHS-C tapes)",
 };
 
-const CITIES = ["Indianapolis", "Carmel", "Westfield", "Zionsville", "Noblesville", "Other"];
+const CITIES = ["Indianapolis", "Carmel", "Fishers", "Westfield", "Zionsville", "Noblesville", "Avon", "Greenwood", "Other"];
 const REFERRAL_SOURCES = ["Facebook", "Friend or Family", "Google Search", "Advertisement", "Nextdoor", "Other"];
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -209,12 +210,12 @@ export default function ContactPage() {
             <FadeIn delay={0.45}>
               <p className="text-xl text-foreground/60 leading-relaxed mb-8 max-w-lg">
                 Fill out the form and I'll get back to you within 24 hours to
-                schedule your free pickup anywhere in the Indianapolis, Carmel, Westfield, Zionsville and Noblesville areas.
+                schedule your free pickup anywhere in the Indianapolis, Carmel, Fishers, Westfield, Zionsville, Noblesville, Avon and Greenwood areas.
               </p>
             </FadeIn>
             <FadeIn delay={0.6}>
               <div className="flex flex-col gap-4 text-base text-foreground/55">
-                <div className="flex items-center gap-3"><span className="text-accent font-bold text-lg">✓</span> Free pickup anywhere in Indianapolis, Carmel, Westfield, Zionsville and Noblesville areas</div>
+                <div className="flex items-center gap-3"><span className="text-accent font-bold text-lg">✓</span> Free pickup anywhere in the Indianapolis, Carmel, Fishers, Westfield, Zionsville, Noblesville, Avon and Greenwood areas</div>
                 <div className="flex items-center gap-3"><span className="text-accent font-bold text-lg">✓</span> Response within 24 hours</div>
                 <div className="flex items-center gap-3"><span className="text-accent font-bold text-lg">✓</span> 100% originals returned</div>
               </div>
@@ -396,7 +397,7 @@ export default function ContactPage() {
                       Original device required
                     </div>
                     <div className="text-[#2B1B0E]/75 text-base mb-4">
-                      I am not able to transfer {selectedDeviceFormats.join(" or ")} without the original playback device,
+                      I am not able to transfer {selectedDeviceFormats.join(", ")} without the original playback device,
                       so you would need to provide it at pickup. Do you still have it?
                     </div>
                     <div className="space-y-4">
@@ -431,8 +432,8 @@ export default function ContactPage() {
                           </div>
                           {devices[fmt] === "no" && (
                             <p className="text-[#8A2B1F] text-base font-semibold mt-2">
-                              Without the original device I will not be able to transfer your {fmt} tapes.
-                              If you can borrow or find one, let me know in the notes below.
+                              Without the original device it is unlikely I will be able to transfer your {fmt} tapes.
+                              You are still welcome to submit your request and mention it in the notes below, and I can see if there is anything I can figure out.
                             </p>
                           )}
                         </div>
@@ -464,29 +465,29 @@ export default function ContactPage() {
                   )}
                 </Field>
 
-               <Field label="How Did You Hear About Us?" required>
-                <select
-                required
-                value={form.referral}
-                onChange={handleReferralChange}
-                className={inputClass}
-                >
-                <option value="" disabled>Select an option</option>
-                  {REFERRAL_SOURCES.map((r) => (
-                  <option key={r} value={r}>{r}</option>
-                  ))}
-                </select>
-                {form.referral === "Other" && (
-                <input
-                  required
-                  type="text"
-                  placeholder="Please specify..."
-                  value={form.referralOther}
-                  onChange={set("referralOther")}
-                  className={`${inputClass} mt-3`}
-                />
-                )}
-            </Field>
+                <Field label="How Did You Hear About Us?" required>
+                  <select
+                    required
+                    value={form.referral}
+                    onChange={handleReferralChange}
+                    className={inputClass}
+                  >
+                    <option value="" disabled>Select an option</option>
+                    {REFERRAL_SOURCES.map((r) => (
+                      <option key={r} value={r}>{r}</option>
+                    ))}
+                  </select>
+                  {form.referral === "Other" && (
+                    <input
+                      required
+                      type="text"
+                      placeholder="Please specify..."
+                      value={form.referralOther}
+                      onChange={set("referralOther")}
+                      className={`${inputClass} mt-3`}
+                    />
+                  )}
+                </Field>
 
                 <Field label="Additional Notes">
                   <textarea
