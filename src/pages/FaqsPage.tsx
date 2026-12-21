@@ -1,7 +1,6 @@
 import { motion } from "motion/react";
 import * as Accordion from "@radix-ui/react-accordion";
 import { ChevronDown } from "lucide-react";
-import { Link } from "react-router";
 import { FadeIn, PageHero } from "../components/ui";
 
 const faqs = [
