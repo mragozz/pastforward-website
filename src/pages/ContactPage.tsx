@@ -464,27 +464,29 @@ export default function ContactPage() {
                   )}
                 </Field>
 
-                <Field label="How Did You Hear About Us?">
-                  <select
-                    value={form.referral}
-                    onChange={handleReferralChange}
-                    className={inputClass}
-                  >
-                    <option value="" disabled>Select an option (optional)</option>
-                    {REFERRAL_SOURCES.map((r) => (
-                      <option key={r} value={r}>{r}</option>
-                    ))}
-                  </select>
-                  {form.referral === "Other" && (
-                    <input
-                      type="text"
-                      placeholder="Please specify..."
-                      value={form.referralOther}
-                      onChange={set("referralOther")}
-                      className={`${inputClass} mt-3`}
-                    />
-                  )}
-                </Field>
+               <Field label="How Did You Hear About Us?" required>
+                <select
+                required
+                value={form.referral}
+                onChange={handleReferralChange}
+                className={inputClass}
+                >
+                <option value="" disabled>Select an option</option>
+                  {REFERRAL_SOURCES.map((r) => (
+                  <option key={r} value={r}>{r}</option>
+                  ))}
+                </select>
+                {form.referral === "Other" && (
+                <input
+                  required
+                  type="text"
+                  placeholder="Please specify..."
+                  value={form.referralOther}
+                  onChange={set("referralOther")}
+                  className={`${inputClass} mt-3`}
+                />
+                )}
+            </Field>
 
                 <Field label="Additional Notes">
                   <textarea
