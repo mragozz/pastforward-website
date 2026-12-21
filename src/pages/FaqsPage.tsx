@@ -64,22 +64,24 @@ export default function FaqsPage() {
             ))}
           </Accordion.Root>
 
-          {/* Still have questions CTA */}
+                   {/* Still have questions CTA */}
           <FadeIn delay={0.3}>
             <div className="mt-16 bg-primary/6 rounded-2xl p-10 border border-primary/15 text-center">
               <h3 className="font-display text-2xl font-bold mb-3">Still have a question?</h3>
               <p className="text-foreground/60 text-lg mb-6">
                 I'm happy to answer anything before you commit to an order. Just
-                reach out.
+                send me an email and I'll get back to you within 24 hours.
               </p>
-              <Link to="/contact">
-                <motion.span
-                  whileHover={{ scale: 1.03, y: -1 }}
-                  className="inline-block bg-primary text-primary-foreground font-bold text-lg px-8 py-4 rounded-2xl hover:bg-[#D9B564] transition-colors cursor-pointer"
-                >
-                  Send Me a Message
-                </motion.span>
-              </Link>
+              <motion.a
+                href="mailto:indypastforward@gmail.com?subject=Question%20about%20Past%20Forward%20Indy"
+                whileHover={{ scale: 1.03, y: -1 }}
+                className="inline-block bg-primary text-primary-foreground font-bold text-lg px-8 py-4 rounded-2xl hover:bg-[#D9B564] transition-colors cursor-pointer"
+              >
+                Email Me
+              </motion.a>
+              <p className="text-foreground/50 text-base mt-5">
+                indypastforward@gmail.com
+              </p>
             </div>
           </FadeIn>
         </div>
